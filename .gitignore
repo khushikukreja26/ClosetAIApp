@@ -1,0 +1,21 @@
+# ---- ANDROID / KOTLIN ----
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+captures/
+.DS_Store
+
+# ---- BACKEND (FastAPI / Python) ----
+ClosetAI-backend/venv/
+ClosetAI-backend/__pycache__/
+ClosetAI-backend/.pytest_cache/
+ClosetAI-backend/*.pyc
+
+# Common
+.env
+*.log
+*.iml
+*.apk
+*.aab

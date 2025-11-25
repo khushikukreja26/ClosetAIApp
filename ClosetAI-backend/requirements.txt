@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+Pillow
+numpy
+scikit-learn
+opencv-python
+torch
+transformers
+sentencepiece
